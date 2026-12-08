@@ -73,7 +73,7 @@ export const PRODUCTS = [
     category: "Focus timer & app blocking",
     tagline: "Make space for focus.",
     description: "Block distractions, settle into a soundscape, and grow a solar system from your completed focus sessions.",
-    status: "Preparing for the App Store",
+    status: "Available for iPhone & iPad",
     href: "/products/astrell",
     mark: "/astrell/icon.png",
     image: "/astrell/first-light.jpg",
